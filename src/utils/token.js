@@ -1,0 +1,2 @@
+export const imoonAuthToken =
+  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvcElkIjoiMTEzNCIsIm9wVGl0bGUiOiJ3ZWthYmV0IiwiaWF0IjoxNzQ0ODcyMjEwLCJleHAiOjIwNjA0NDgyMTB9.MNprlWu0nqPSzSMDzKdxwQaaeKffUDrhpD2FBtvUbpQ";
