@@ -55,7 +55,7 @@ function DepositModal({ open, onOk, onCancel, showDepositModal }) {
     >
       <div className=" rounded-lg  duration-300 p-6">
         <p className="text-white font-normal text-sm my-4">
-          Deposit money to your betnasi account
+          Deposit money to your ngiribets account
         </p>
         <Input
           placeholder="Enter amount to deposit"
@@ -89,7 +89,7 @@ function DepositModal({ open, onOk, onCancel, showDepositModal }) {
         <p className="text-white my-6">Minimum KES10</p>
         <Button
           type="primary"
-          className="bg-primary text-black hover:bg-bgBody px-10"
+          className="bg-primary text-white hover:bg-bgBody px-10"
           // onClick={handlePayment}
         >
           {isLoading ? <Loader /> : "Deposit"}

@@ -27,7 +27,7 @@ function DeleteModal({ open, onOk, onCancel }) {
           <CancelBtn />
 
           <Button
-            className="bg-[red] text-white"
+            className="bg-primary text-white"
             onClick={() => {
               deleteAccountFn();
               deleteAccount();

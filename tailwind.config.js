@@ -11,7 +11,7 @@ export default {
         sans: ["Satoshi", ...defaultTheme.fontFamily.sans],
       },
       colors: {
-        primary: "#66FD4D",
+        primary: "#a855f7",
         secondary: "#324456",
         textGrey: "#fff",
         bgBody: "#16202c",

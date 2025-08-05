@@ -100,7 +100,7 @@ function ProfilePage() {
           <MoveBack />
           <div className="flex items-center justify-center mt-6">
             <Avatar
-              className="bg-primary text-black text-center"
+              className="bg-primary text-white text-center"
               shape="circle"
               size={64}
               icon={<UserOutlined />}
@@ -134,7 +134,7 @@ function ProfilePage() {
                 {/* Bonus Section */}
                 <div className="flex items-center gap-3">
                   <div className="bg-primary py-1 px-4 rounded-md">
-                    <p className="text-black font-medium text-base">Claim</p>
+                    <p className="text-white font-medium text-base">Claim</p>
                   </div>
                 </div>
               </div>
@@ -144,7 +144,7 @@ function ProfilePage() {
           <div className="px-4 md:px-4 lg:px-4 py-0">
             <Link to={`/promotion`}>
               <Badge.Ribbon
-                color="#66FD4D"
+                color="#a855f7"
                 text="New"
                 className="text-black"
                 style={{ color: "#000" }}
@@ -210,7 +210,7 @@ function ProfilePage() {
               <p className="text-textGrey my-6">Minimum KES10</p>
               <Button
                 type="primar"
-                className="bg-primary text-black hover:bg-primary px-10"
+                className="bg-primary text-white hover:bg-primary px-10"
                 // onClick={handlePayment}
               >
                 {isLoading ? <Loader /> : "Deposit"}
@@ -237,7 +237,7 @@ function ProfilePage() {
 
               <Button
                 type="primar"
-                className="bg-primary text-black hover:bg-red-600 px-10 cursor-pointer"
+                className="bg-primary text-white hover:bg-red-600 px-10 cursor-pointer"
                 // onClick={() => handleWithdraw()}
               >
                 {isWithdrawing ? <Loader /> : "Withdraw"}

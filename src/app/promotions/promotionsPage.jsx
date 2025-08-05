@@ -1,5 +1,4 @@
 import MoveBack from "../../components/MoveBack";
-import Navbar from "../../components/Navbar";
 import PromotionsCard from "../../components/promotions/PromotionsCard";
 
 function PromotionsPage() {
@@ -8,17 +7,14 @@ function PromotionsPage() {
       <MoveBack />
       {/* <Navbar /> */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6 p-3 mb-16 max-w-6xl mx-auto">
+        <PromotionsCard src="/aero-banner.avif" gametitle="Aero freebets" />
         <PromotionsCard
-          src="/assets/banner1.png"
-          gametitle="Crash Royale Free Bets"
+          src="/aviator-banner.avif"
+          gametitle="Aviator Freebets"
         />
         <PromotionsCard
-          src="/assets/banner2.png"
-          gametitle="Crash 1917 Free Bets"
-        />
-        <PromotionsCard
-          src="/assets/banner3.png"
-          gametitle="AviatorFree Bets"
+          src="/aviatrix-banner.avif"
+          gametitle="Aviator freebets"
         />
       </div>
     </div>

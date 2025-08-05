@@ -32,6 +32,7 @@ import LaunchVimPlayGames from "./app/homepage/LaunchVimPlayGames";
 import PrivacyPolicy from "./app/Auth/PrivacyPolicy";
 import AMlPolicy from "./app/Auth/AMLPolicy";
 import TermsAndConditions from "./app/Auth/TermsOfService";
+import ResponsibleGambling from "./app/Auth/ResponsibleGaming";
 // import { useTawk } from "./hooks/useTawk";
 
 function useAutoLogout(token, logoutFunction) {
@@ -145,6 +146,10 @@ function App() {
                         />
                         <Route path="amlPolicy" element={<AMlPolicy />} />
                         <Route
+                          path="responsible-gaming"
+                          element={<ResponsibleGambling />}
+                        />
+                        <Route
                           path="termsAndCondition"
                           element={<TermsAndConditions />}
                         />
@@ -169,8 +174,8 @@ function App() {
                   fontSize: "16px",
                   maxWidth: "500px",
                   padding: "16px 24px",
-                  backgroundColor: "#66FD4D",
-                  color: "#000",
+                  backgroundColor: "#9333ea",
+                  color: "#fff",
                   zIndex: 9999999,
                 },
               }}

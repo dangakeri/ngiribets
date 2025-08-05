@@ -5,11 +5,11 @@ function SplashLoader() {
         {/* Your animated loader */}
         <div className="glow-dot animate-ping  rounded-full relative w-24 h-24">
           <img
-            src="././assets/loader.png"
-            alt="Betnasi"
+            src="/favicon.png"
+            alt="ngiribets"
             className="w-full h-full object-cover"
           />
-          <div className="absolute top-0 left-0 w-full h-full bg-[#FFD600] rounded-full animate-growGlow opacity-30"></div>
+          <div className="absolute top-0 left-0 w-full h-full bg-purple-500 rounded-full animate-growGlow opacity-30"></div>
         </div>
       </div>
     </div>

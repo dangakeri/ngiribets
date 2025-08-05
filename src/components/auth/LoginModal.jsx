@@ -106,7 +106,7 @@ function LoginModal({ open, onOk, onCancel, showRegisterModal }) {
         </Link>
 
         <button
-          className="w-full py-3 rounded-md mb-6 bg-primary text-black"
+          className="w-full py-3 rounded-md mb-6 bg-primary text-white"
           type="submit"
         >
           {isLoading ? <Loader /> : "Login"}

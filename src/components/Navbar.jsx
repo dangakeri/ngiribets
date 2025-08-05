@@ -19,7 +19,7 @@ function Navbar({}) {
       <div>
         <Link to={`/`}>
           <img
-            src="/assets/betnasi-logo.png"
+            src="/logo.png"
             alt="logo"
             className="h-[3rem] lg:w-auto xs:w-auto xs:h-[2rem]"
           />

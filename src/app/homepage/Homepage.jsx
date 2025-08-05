@@ -140,7 +140,7 @@ function Homepage() {
       {/* <Toaster /> */}
       {initialRound == 0 && sessionRound != 1 && <PopUp />}
       <AviatorBanner />
-      <Navbar />{" "}
+      <Navbar />
       <div className="overflow-x-auto w-full px-2 my-4 scrollbar-hide">
         <div className="flex space-x-4 whitespace-nowrap">
           {tabs.map((tab) => (
@@ -149,7 +149,7 @@ function Homepage() {
               onClick={() => handleTabClick(tab.key)}
               className={`flex items-center gap-2 px-4 py-2 min-w-fit rounded-full text-sm font-medium ${
                 activeTab === tab.key
-                  ? "bg-primary text-black"
+                  ? "bg-primary text-white"
                   : "bg-secondary text-white"
               }`}
             >

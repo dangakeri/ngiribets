@@ -1,11 +1,5 @@
 import { Carousel } from "antd";
-const contentStyle = {
-  height: "160px",
-  color: "#fff",
-  lineHeight: "160px",
-  textAlign: "center",
-  background: "#364d79",
-};
+
 function CorouselBanner() {
   return (
     <div className="lg:grid lg:grid-cols-[20vw,1fr,20vw] sm:min-w-full rounded">
@@ -17,17 +11,17 @@ function CorouselBanner() {
           className="md:h-[12rem] h-[6rem] rounded"
         >
           <img
-            src="/assets/banner1.png"
+            src="/aero-banner.avif"
             alt="most populars banner"
             className="object-fit  md:h-[12rem] h-[6rem] rounded"
           />
           <img
-            src="/assets/banner2.png"
+            src="/aviator-banner.avif"
             alt="most populars banner"
             className="object-fit  md:h-[12rem] h-[6rem] rounded"
           />
           <img
-            src="/assets/banner3.png"
+            src="/aviatrix-banner.avif"
             alt="most populars banner"
             className="object-fit  md:h-[12rem] h-[6rem] rounded"
           />

@@ -6,8 +6,9 @@ function Footer() {
       <div className="container mx-auto px-4 flex flex-col sm:space--2">
         <h1 className="font-semibold lg:text-justify">License</h1>
         <p className="text-sm md:text-base lg:text-base text-textGrey text-justify">
-          BETNASI IS OWNED AND OPERATED BY SICHER SOLUTIONS LIMITED, LICENSED BY
-          THE BETTING CONTROL AND LICENSING BOARD LICENSE NUMBER BK0000783
+          NGIRIBETS IS OWNED AND OPERATED BY FASTBOOK SOLUTIONS LIMITED,
+          LICENSED BY THE BETTING CONTROL AND LICENSING BOARD LICENSE NUMBER
+          0000803
         </p>
 
         <div className="w-full">
@@ -26,7 +27,7 @@ function Footer() {
             Responsible Gaming Policy
           </h1>
           <p className="text-sm md:text-base lg:text-base text-textGrey text-justify">
-            Betnasi.bet is dedicated to responsible gaming and a safe betting
+            Ngiribets is dedicated to responsible gaming and a safe betting
             environment. Underage gambling is strictly prohibited, and players
             must be at least 18 years old to participate. Please gamble
             responsibly and seek support if needed.
@@ -34,11 +35,11 @@ function Footer() {
         </div>
 
         <div className="flex lg:flex-row xs:grid xs:grid-cols-1 gap-2 mt-4 text-sm xs:mx-0 lg:items-center lg:justify-center">
-          <Link to="/privacyPolicy">
+          {/* <Link to="/privacyPolicy">
             <p className="hover:underline">Privacy Policy</p>
-          </Link>
-          <Link to="/amlPolicy">
-            <p className="hover:underline"> Anti-Money Laundering Policy</p>
+          </Link> */}
+          <Link to="/responsible-gaming">
+            <p className="hover:underline">Responsible gaming</p>
           </Link>
           <Link to="/termsAndCondition">
             <p className="hover:underline"> Terms and Conditions</p>
@@ -58,7 +59,7 @@ function Footer() {
           }}
         />
         <p className="text-sm text-center">
-          &copy; {new Date().getFullYear()} Betnasi.bet. All rights reserved.
+          &copy; {new Date().getFullYear()} Ngiribets. All rights reserved.
         </p>
       </div>
     </footer>
