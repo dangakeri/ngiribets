@@ -30,7 +30,7 @@ function PopUp() {
           <div className="bg-white rounded-lg shadow-lg max-w-md w-full overflow-hidden">
             <div className="w-full h-[24rem]">
               <img
-                src={"assets/popup.png"}
+                src={"/referral-banner.png"}
                 alt="Promo"
                 className="w-full h-full object-fit rounded-t-lg"
               />
